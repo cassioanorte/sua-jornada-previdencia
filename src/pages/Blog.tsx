@@ -1,3 +1,4 @@
+import { useEffect } from "react";
 import { Link } from "react-router-dom";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
@@ -38,7 +39,31 @@ const parseBlogDate = (date: string) => {
   return new Date(Number(year), month, Number(day)).getTime();
 };
 
+const BLOG_TITLE = "Blog de Direito Previdenciário | Spier & Anorte";
+const BLOG_DESC =
+  "Artigos sobre aposentadoria, auxílio-doença, BPC/LOAS, pensão por morte e revisões do INSS, escritos por advogados previdenciaristas da Serra Gaúcha.";
+
+const setHeadMeta = (attr: "name" | "property", key: string, value: string) => {
+  let el = document.head.querySelector(`meta[${attr}="${key}"]`);
+  if (!el) {
+    el = document.createElement("meta");
+    el.setAttribute(attr, key);
+    document.head.appendChild(el);
+  }
+  el.setAttribute("content", value);
+};
+
 const Blog = () => {
+  // Title/description próprios do /blog/ (antes repetia os da home).
+  useEffect(() => {
+    document.title = BLOG_TITLE;
+    setHeadMeta("name", "description", BLOG_DESC);
+    setHeadMeta("property", "og:title", BLOG_TITLE);
+    setHeadMeta("property", "og:description", BLOG_DESC);
+    setHeadMeta("name", "twitter:title", BLOG_TITLE);
+    setHeadMeta("name", "twitter:description", BLOG_DESC);
+  }, []);
+
   const sortedPosts = [...blogPosts].sort((a, b) => parseBlogDate(b.date) - parseBlogDate(a.date));
 
   return (

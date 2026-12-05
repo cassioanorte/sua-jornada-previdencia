@@ -21,9 +21,9 @@ import {
   Home,
 } from "lucide-react";
 import teamImage from "@/assets/team.jpg";
-import socioRodrigo from "@/assets/socio-rodrigo.png";
-import socioPaloma from "@/assets/socio-paloma.png";
-import socioCassio from "@/assets/socio-cassio.png";
+import socioRodrigo from "@/assets/socio-rodrigo.webp";
+import socioPaloma from "@/assets/socio-paloma.webp";
+import socioCassio from "@/assets/socio-cassio.webp";
 import { Link } from "react-router-dom";
 
 const Index = () => {
@@ -37,55 +37,55 @@ const Index = () => {
       title: "Auxílio Doença",
       description: "Orientação sobre o benefício para quem está temporariamente incapaz de trabalhar. Transparência em todo o processo.",
       icon: <Heart className="w-6 h-6" />,
-      href: "/auxilio-doenca"
+      href: "/auxilio-doenca/"
     },
     {
       title: "Auxílio Maternidade",
       description: "Proteção para mães trabalhadoras. Orientamos o pedido do salário-maternidade com segurança.",
       icon: <Heart className="w-6 h-6" />,
-      href: "/auxilio-maternidade"
+      href: "/auxilio-maternidade/"
     },
     {
       title: "Auxílio Acidente",
       description: "Indenização para quem sofreu acidente de trabalho. Defesa dos seus direitos com experiência.",
       icon: <Shield className="w-6 h-6" />,
-      href: "/auxilio-acidente"
+      href: "/auxilio-acidente/"
     },
     {
       title: "Aposentadoria por Idade",
       description: "Conquiste sua aposentadoria com segurança. Análise completa do seu caso e documentação.",
       icon: <Users className="w-6 h-6" />,
-      href: "/aposentadoria-idade"
+      href: "/aposentadoria-idade/"
     },
     {
       title: "Aposentadoria por Tempo de Contribuição",
       description: "Maximize o valor do seu benefício. Revisão completa do tempo de contribuição.",
       icon: <Clock className="w-6 h-6" />,
-      href: "/aposentadoria-tempo"
+      href: "/aposentadoria-tempo/"
     },
     {
       title: "Aposentadoria Especial",
       description: "Para quem trabalhou em condições especiais. Analisamos o reconhecimento do tempo especial.",
       icon: <Shield className="w-6 h-6" />,
-      href: "/aposentadoria-especial"
+      href: "/aposentadoria-especial/"
     },
     {
       title: "Aposentadoria Rural",
       description: "Orientação para trabalhadores rurais e segurados especiais.",
       icon: <Briefcase className="w-6 h-6" />,
-      href: "/aposentadoria-rural"
+      href: "/aposentadoria-rural/"
     },
     {
       title: "BPC/LOAS",
       description: "Assistência para idosos e pessoas com deficiência. Dignidade e respeito em todo o atendimento.",
       icon: <FileText className="w-6 h-6" />,
-      href: "/bpc-loas"
+      href: "/bpc-loas/"
     },
     {
       title: "Pensão por Morte",
       description: "Suporte jurídico para dependentes que têm direito ao benefício após o falecimento do segurado.",
       icon: <Home className="w-6 h-6" />,
-      href: "/pensao-morte"
+      href: "/pensao-morte/"
     }
   ];
 
@@ -187,7 +187,7 @@ const Index = () => {
                 </span>
               </button>
               <Link
-                to="/areas-de-atuacao"
+                to="/areas-de-atuacao/"
                 className="inline-flex items-center transition-colors hover:bg-[rgba(212,184,136,0.08)]"
                 style={{
                   border: "1px solid rgba(212,184,136,0.45)",
@@ -378,14 +378,14 @@ const Index = () => {
           {/* Grid */}
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4" style={{ gap: 12 }}>
             {[
-              { roman: "I", title: "Aposentadorias", desc: "Idade · tempo · especial · professor · híbrida rural · regras de transição EC 103/2019.", href: "/areas-de-atuacao", line: "#d4b888" },
-              { roman: "II", title: "Incapacidade", desc: "Auxílio-doença, invalidez e auxílio-acidente. Acompanhamento de perícia médica.", href: "/auxilio-doenca", line: "#b89968" },
-              { roman: "III", title: "Benefícios rurais", desc: "Segurado especial, salário-maternidade rural, pensão e aposentadoria rural.", href: "/aposentadoria-rural", line: "#9a7d4f" },
-              { roman: "IV", title: "Salário-maternidade", desc: "Empregadas, autônomas, MEIs, desempregadas e seguradas especiais. Inclui adoção.", href: "/auxilio-maternidade", line: "#d4b888" },
-              { roman: "V", title: "Pensão por morte", desc: "União estável, dependência econômica e divisão entre dependentes.", href: "/pensao-morte", line: "#b89968" },
-              { roman: "VI", title: "BPC / LOAS", desc: "Benefício de Prestação Continuada para idosos e pessoas com deficiência.", href: "/bpc-loas", line: "#9a7d4f" },
-              { roman: "VII", title: "Revisões", desc: "Vida toda · teto · tempo especial · revisão de RMI. Análise integral do CNIS.", href: "/areas-de-atuacao", line: "#d4b888" },
-              { roman: "VIII", title: "Recursos administrativos", desc: "JR e CRPS. Para retomar benefícios cessados ou reformar decisões da Previdência.", href: "/areas-de-atuacao", line: "#b89968" },
+              { roman: "I", title: "Aposentadorias", desc: "Idade · tempo · especial · professor · híbrida rural · regras de transição EC 103/2019.", href: "/areas-de-atuacao/", line: "#d4b888" },
+              { roman: "II", title: "Incapacidade", desc: "Auxílio-doença, invalidez e auxílio-acidente. Acompanhamento de perícia médica.", href: "/auxilio-doenca/", line: "#b89968" },
+              { roman: "III", title: "Benefícios rurais", desc: "Segurado especial, salário-maternidade rural, pensão e aposentadoria rural.", href: "/aposentadoria-rural/", line: "#9a7d4f" },
+              { roman: "IV", title: "Salário-maternidade", desc: "Empregadas, autônomas, MEIs, desempregadas e seguradas especiais. Inclui adoção.", href: "/auxilio-maternidade/", line: "#d4b888" },
+              { roman: "V", title: "Pensão por morte", desc: "União estável, dependência econômica e divisão entre dependentes.", href: "/pensao-morte/", line: "#b89968" },
+              { roman: "VI", title: "BPC / LOAS", desc: "Benefício de Prestação Continuada para idosos e pessoas com deficiência.", href: "/bpc-loas/", line: "#9a7d4f" },
+              { roman: "VII", title: "Revisões", desc: "Vida toda · teto · tempo especial · revisão de RMI. Análise integral do CNIS.", href: "/areas-de-atuacao/", line: "#d4b888" },
+              { roman: "VIII", title: "Recursos administrativos", desc: "JR e CRPS. Para retomar benefícios cessados ou reformar decisões da Previdência.", href: "/areas-de-atuacao/", line: "#b89968" },
             ].map((card, i) => (
               <Link
                 key={i}
@@ -485,7 +485,7 @@ const Index = () => {
             </div>
             <div className="lg:text-right">
               <Link
-                to="/direito-publico-municipal"
+                to="/direito-publico-municipal/"
                 className="inline-flex items-center transition-colors hover:bg-[rgba(212,184,136,0.08)]"
                 style={{
                   border: "1px solid rgba(212,184,136,0.45)",
@@ -544,6 +544,8 @@ const Index = () => {
                 bio: "Atuação dedicada ao Direito Previdenciário em JEFs, varas federais e TRF4. Foco em benefícios por incapacidade, aposentadoria especial e revisões.",
                 tags: ["Incapacidade", "Aposentadoria especial", "Revisões"],
                 photo: socioRodrigo,
+                photoW: 511,
+                photoH: 768,
               },
               {
                 name: "Cassio Fraga Anorte",
@@ -553,6 +555,8 @@ const Index = () => {
                 bio: "Atuação consolidada em direito previdenciário, com foco em segurado especial rural, salário-maternidade e auxílio-acidente (Tema 416 STJ).",
                 tags: ["Rural", "Maternidade", "Auxílio-acidente"],
                 photo: socioCassio,
+                photoW: 768,
+                photoH: 512,
               },
               {
                 name: "Paloma Nicole Schabarum",
@@ -562,6 +566,8 @@ const Index = () => {
                 bio: "Atua em revisões e cálculos previdenciários. Coordena a carteira de revisão da vida toda e teto do escritório.",
                 tags: ["Revisões", "Cálculos", "Recursos JR/CRPS"],
                 photo: socioPaloma,
+                photoW: 606,
+                photoH: 499,
               },
             ].map((p, i) => (
               <article
@@ -587,7 +593,10 @@ const Index = () => {
                     <img
                       src={p.photo}
                       alt={`Retrato de ${p.name}`}
+                      width={p.photoW}
+                      height={p.photoH}
                       loading="lazy"
+                      decoding="async"
                       style={{
                         position: "absolute",
                         inset: 0,

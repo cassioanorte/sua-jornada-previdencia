@@ -20,19 +20,19 @@ const linkStyle: React.CSSProperties = {
 };
 
 const areas = [
-  { label: "Aposentadorias", to: "/areas-de-atuacao" },
-  { label: "Incapacidade", to: "/auxilio-doenca" },
-  { label: "Rural", to: "/aposentadoria-rural" },
-  { label: "Pensões", to: "/pensao-morte" },
-  { label: "Maternidade", to: "/auxilio-maternidade" },
-  { label: "Revisões", to: "/areas-de-atuacao" },
+  { label: "Aposentadorias", to: "/areas-de-atuacao/" },
+  { label: "Incapacidade", to: "/auxilio-doenca/" },
+  { label: "Rural", to: "/aposentadoria-rural/" },
+  { label: "Pensões", to: "/pensao-morte/" },
+  { label: "Maternidade", to: "/auxilio-maternidade/" },
+  { label: "Revisões", to: "/areas-de-atuacao/" },
 ];
 
 const escritorio = [
-  { label: "Sócios", to: "/quem-somos" },
+  { label: "Sócios", to: "/quem-somos/" },
   { label: "Conteúdo", to: "/blog/" },
-  { label: "Casos", to: "/quem-somos#casos" },
-  { label: "FAQ", to: "/contato#faq" },
+  { label: "Casos", to: "/quem-somos/#casos" },
+  { label: "FAQ", to: "/contato/#faq" },
   { label: "Privacidade", to: "/privacidade/" },
   { label: "Termos de uso", to: "/termos/" },
 ];
@@ -164,7 +164,7 @@ const Footer = () => {
         {/* Cities (SEO) */}
         <div style={{ marginTop: 56, paddingTop: 32, borderTop: "1px solid rgba(184,153,104,0.18)" }}>
           <Link
-            to="/advogado-previdenciario-rs"
+            to="/advogado-previdenciario-rs/"
             className="font-mono uppercase"
             style={{
               fontSize: 10,
@@ -180,7 +180,7 @@ const Footer = () => {
             {cityPages.map((city) => (
               <Link
                 key={city.slug}
-                to={`/advogado-previdenciario/${city.slug}`}
+                to={`/advogado-previdenciario/${city.slug}/`}
                 className="font-mono uppercase hover:text-[#d4b888] hover:border-[#d4b888]/40 transition-colors"
                 style={{
                   fontSize: 10,

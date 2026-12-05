@@ -8,9 +8,26 @@ import { getBlogPostBySlug } from "@/data/blogPosts";
 import RelatedPosts from "@/components/RelatedPosts";
 import ArticleContent from "@/components/ArticleContent";
 import { cityPages } from "@/data/cityPages";
+import blogPostModified from "@/data/blogPostModified";
 
 const SITE_URL = "https://spiereanorte.adv.br";
 const BRAND = "Spier & Anorte";
+
+// Autor dos artigos: advogado nomeado, com OAB (dados do /quem-somos/ e do JSON-LD da home).
+const AUTHOR_NAME = "Cassio Fraga Anorte";
+const AUTHOR_OAB = "OAB/RS 73.679";
+const AUTHOR_ID = `${SITE_URL}/#cassio-fraga-anorte`;
+
+// Corta em palavra inteira (nunca no meio da palavra), com reticências só se cortou.
+const cutAtWord = (text: string, max: number): string => {
+  const t = text.replace(/\s+/g, " ").trim();
+  if (t.length <= max) return t;
+  const slice = t.slice(0, max - 1);
+  const cut = slice.lastIndexOf(" ");
+  return slice.slice(0, cut > 0 ? cut : slice.length).replace(/[\s,;:.\-–]+$/, "") + "…";
+};
+
+const formatBr = (iso: string) => iso.split("-").reverse().join("/");
 
 // Converte a data em pt-BR ("29 de maio de 2026", "17 de Março de 2026")
 // ou ISO ("2025-07-15") para o formato ISO 8601 (YYYY-MM-DD) exigido pelo schema.
@@ -54,7 +71,7 @@ const descFromContent = (content: string | null): string => {
     .find(l => l && !l.startsWith("#") && !l.startsWith("|") && !l.startsWith("-") && !l.startsWith("*"));
   if (!firstText) return "";
   const clean = firstText.replace(/\*\*/g, "");
-  return clean.length > 160 ? clean.slice(0, 157).trimEnd() + "..." : clean;
+  return cutAtWord(clean, 160);
 };
 
 const BlogPost = () => {
@@ -76,16 +93,16 @@ const BlogPost = () => {
     if (!post) return;
 
     const url = `${SITE_URL}/blog/${post.id}/`;
-    const description = (post.excerpt && post.excerpt.trim()) || descFromContent(content);
-    // Título ~50-60 chars: título do artigo + marca. Encurta o título se muito longo.
-    const maxTitleLen = 60 - (BRAND.length + 3); // reserva " | Spier & Anorte"
-    const shortTitle =
-      post.title.length > maxTitleLen
-        ? post.title.slice(0, maxTitleLen - 1).trimEnd() + "…"
-        : post.title;
-    const fullTitle = `${shortTitle} | ${BRAND}`;
+    const description = cutAtWord((post.excerpt && post.excerpt.trim()) || descFromContent(content), 160);
+    // Title: com a marca se couber em 65 caracteres; senão só o título do artigo.
+    // Nunca corta no meio da palavra: título longo vai inteiro (o Google encurta na SERP).
+    const withBrand = `${post.title} | ${BRAND}`;
+    const fullTitle = withBrand.length <= 65 ? withBrand : post.title;
     const image = post.image ? `${SITE_URL}${post.image}` : `${SITE_URL}/og-image.jpg`;
     const datePublished = toIsoDate(post.date);
+    const modifiedRaw = blogPostModified[post.id];
+    const dateModified =
+      datePublished && modifiedRaw && modifiedRaw > datePublished ? modifiedRaw : datePublished;
 
     document.title = fullTitle;
     setMeta("name", "description", description);
@@ -106,7 +123,15 @@ const BlogPost = () => {
       description,
       inLanguage: "pt-BR",
       mainEntityOfPage: { "@type": "WebPage", "@id": url },
-      author: { "@type": "Organization", name: "Spier & Anorte Sociedade de Advogados", url: SITE_URL },
+      author: {
+        "@type": "Person",
+        "@id": AUTHOR_ID,
+        name: AUTHOR_NAME,
+        jobTitle: "Advogado",
+        url: `${SITE_URL}/quem-somos/`,
+        identifier: { "@type": "PropertyValue", propertyID: "OAB/RS", value: "73.679" },
+        worksFor: { "@id": `${SITE_URL}/#organization` },
+      },
       publisher: {
         "@type": "Organization",
         name: "Spier & Anorte Sociedade de Advogados",
@@ -117,7 +142,7 @@ const BlogPost = () => {
     };
     if (datePublished) {
       ld.datePublished = datePublished;
-      ld.dateModified = datePublished;
+      ld.dateModified = dateModified;
     }
     const LD_ID = "ld-blogposting";
     let script = document.getElementById(LD_ID) as HTMLScriptElement | null;
@@ -159,6 +184,10 @@ const BlogPost = () => {
       if (bc) bc.remove();
     };
   }, [post, content]);
+
+  const pubIso = toIsoDate(post?.date);
+  const modIso = post ? blogPostModified[post.id] : undefined;
+  const updatedBr = pubIso && modIso && modIso > pubIso ? formatBr(modIso) : null;
 
   const handleWhatsApp = () => {
     window.open("https://wa.link/hdn70i", "_blank");
@@ -215,8 +244,19 @@ const BlogPost = () => {
               </div>
               <div className="flex items-center gap-2">
                 <Tag className="w-4 h-4" />
-                <span>{post.author}</span>
+                <span>
+                  Por{" "}
+                  <Link to="/quem-somos/" rel="author" className="underline underline-offset-2 hover:text-primary-foreground">
+                    {AUTHOR_NAME}
+                  </Link>
+                  , advogado ({AUTHOR_OAB})
+                </span>
               </div>
+              {updatedBr && (
+                <div className="flex items-center gap-2">
+                  <span>Atualizado em {updatedBr}</span>
+                </div>
+              )}
             </div>
           </div>
         </div>
@@ -258,14 +298,14 @@ const BlogPost = () => {
                 {cityPages.slice(0, 8).map((city) => (
                   <Link
                     key={city.slug}
-                    to={`/advogado-previdenciario/${city.slug}`}
+                    to={`/advogado-previdenciario/${city.slug}/`}
                     className="text-sm px-3 py-1.5 rounded-full border border-primary/20 text-primary hover:bg-primary/5 transition-colors"
                   >
                     Advogado previdenciário em {city.name}
                   </Link>
                 ))}
                 <Link
-                  to="/advogado-previdenciario-rs"
+                  to="/advogado-previdenciario-rs/"
                   className="text-sm px-3 py-1.5 rounded-full border border-primary/20 text-primary hover:bg-primary/5 transition-colors"
                 >
                   Todas as cidades do RS →

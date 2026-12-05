@@ -32,7 +32,7 @@ const AuxilioMaternidade = () => {
                 Fale com a equipe
               </Button>
               <Button variant="hero" size="xl" asChild className="bg-accent hover:bg-accent-hover">
-                <Link to="/quiz-auxilio-maternidade" className="max-w-[300px] !h-auto !py-4 text-center !whitespace-normal !leading-tight">
+                <Link to="/quiz-auxilio-maternidade/" className="max-w-[300px] !h-auto !py-4 text-center !whitespace-normal !leading-tight">
                   <ClipboardList className="w-5 h-5 flex-shrink-0" />
                   Descubra Agora Mesmo Se Você Tem Direito
                 </Link>

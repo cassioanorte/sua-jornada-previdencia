@@ -24,15 +24,15 @@ const valeParanhana = cityPages.filter(c => valeParanhanaSlugs.includes(c.slug))
 const metropolitana = cityPages.filter(c => metropolitanaSlugs.includes(c.slug));
 
 const services = [
-  { name: "Aposentadoria por Idade", href: "/aposentadoria-idade" },
-  { name: "Aposentadoria por Tempo de Contribuição", href: "/aposentadoria-tempo" },
-  { name: "Aposentadoria Especial", href: "/aposentadoria-especial" },
-  { name: "Aposentadoria Rural", href: "/aposentadoria-rural" },
-  { name: "Auxílio Doença", href: "/auxilio-doenca" },
-  { name: "Auxílio Acidente", href: "/auxilio-acidente" },
-  { name: "Auxílio Maternidade", href: "/auxilio-maternidade" },
-  { name: "BPC/LOAS", href: "/bpc-loas" },
-  { name: "Pensão por Morte", href: "/pensao-morte" },
+  { name: "Aposentadoria por Idade", href: "/aposentadoria-idade/" },
+  { name: "Aposentadoria por Tempo de Contribuição", href: "/aposentadoria-tempo/" },
+  { name: "Aposentadoria Especial", href: "/aposentadoria-especial/" },
+  { name: "Aposentadoria Rural", href: "/aposentadoria-rural/" },
+  { name: "Auxílio Doença", href: "/auxilio-doenca/" },
+  { name: "Auxílio Acidente", href: "/auxilio-acidente/" },
+  { name: "Auxílio Maternidade", href: "/auxilio-maternidade/" },
+  { name: "BPC/LOAS", href: "/bpc-loas/" },
+  { name: "Pensão por Morte", href: "/pensao-morte/" },
 ];
 
 const differentials = [
@@ -49,7 +49,7 @@ const CityGrid = ({ title, cities }: { title: string; cities: typeof cityPages }
       {cities.map((city) => (
         <Link
           key={city.slug}
-          to={`/advogado-previdenciario/${city.slug}`}
+          to={`/advogado-previdenciario/${city.slug}/`}
           className="flex items-center gap-2 px-4 py-3 rounded-xl bg-card border border-border hover:border-primary/30 hover:shadow-md transition-all group"
         >
           <MapPin className="w-4 h-4 text-primary flex-shrink-0" />

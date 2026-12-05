@@ -11,55 +11,55 @@ const AreasDeAtuacao = () => {
       title: "Auxílio Doença",
       description: "Suporte completo para quem está temporariamente incapacitado para o trabalho devido a problemas de saúde.",
       icon: <Heart className="w-6 h-6" />,
-      href: "/auxilio-doenca"
+      href: "/auxilio-doenca/"
     },
     {
       title: "Auxílio Maternidade",
       description: "Orientação sobre os direitos das mães trabalhadoras durante a licença-maternidade.",
       icon: <Baby className="w-6 h-6" />,
-      href: "/auxilio-maternidade"
+      href: "/auxilio-maternidade/"
     },
     {
       title: "Aposentadoria por Idade",
       description: "Orientação completa para conquistar sua aposentadoria quando atingir a idade mínima exigida.",
       icon: <Users className="w-6 h-6" />,
-      href: "/aposentadoria-idade"
+      href: "/aposentadoria-idade/"
     },
     {
       title: "Aposentadoria por Tempo de Contribuição",
       description: "Maximização do valor do seu benefício através da análise detalhada do tempo de contribuição.",
       icon: <Clock className="w-6 h-6" />,
-      href: "/aposentadoria-tempo"
+      href: "/aposentadoria-tempo/"
     },
     {
       title: "Aposentadoria Especial",
       description: "Reconhecimento do direito de quem trabalhou exposto a agentes nocivos à saúde.",
       icon: <Shield className="w-6 h-6" />,
-      href: "/aposentadoria-especial"
+      href: "/aposentadoria-especial/"
     },
     {
       title: "Aposentadoria Rural",
       description: "Defesa dos direitos dos trabalhadores rurais com experiência comprovada em casos complexos.",
       icon: <Briefcase className="w-6 h-6" />,
-      href: "/aposentadoria-rural"
+      href: "/aposentadoria-rural/"
     },
     {
       title: "Auxílio Acidente",
       description: "Indenização para quem sofreu acidente e ficou com sequelas que reduzem a capacidade de trabalho.",
       icon: <Shield className="w-6 h-6" />,
-      href: "/auxilio-acidente"
+      href: "/auxilio-acidente/"
     },
     {
       title: "BPC/LOAS",
       description: "Assistência no pedido do benefício de prestação continuada para idosos e pessoas com deficiência.",
       icon: <FileText className="w-6 h-6" />,
-      href: "/bpc-loas"
+      href: "/bpc-loas/"
     },
     {
       title: "Pensão por Morte",
       description: "Suporte jurídico para dependentes que têm direito ao benefício após o falecimento do segurado.",
       icon: <Home className="w-6 h-6" />,
-      href: "/pensao-morte"
+      href: "/pensao-morte/"
     }
   ];
 

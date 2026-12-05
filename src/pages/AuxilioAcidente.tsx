@@ -58,7 +58,7 @@ const AuxilioAcidente = () => {
                 Fale com a equipe
               </Button>
               <Button variant="hero" size="xl" asChild className="bg-accent hover:bg-accent-hover">
-                <Link to="/quiz-auxilio-acidente">
+                <Link to="/quiz-auxilio-acidente/">
                   <ClipboardList className="w-5 h-5" />
                   Faça o Quiz Informativo
                 </Link>

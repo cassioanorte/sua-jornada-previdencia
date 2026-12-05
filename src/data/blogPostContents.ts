@@ -3557,7 +3557,7 @@ O **LTCAT** é peça-chave para comprovação do direito à aposentadoria especi
 
 Quer que nossa equipe analise seu LTCAT e prepare um requerimento robusto? **Solicite análise documental** com nossos advogados especialistas em aposentadoria especial.
 
-**Links relacionados:** [PPP](/blog/ppp-o-que-e-como-obter), [Guia Pilar de Aposentadoria Especial](/blog/aposentadoria-especial-guia-completo), [Jurisprudência sobre LTCAT](/blog/aposentadoria-especial-guia-completo).
+**Links relacionados:** [PPP](/blog/ppp-o-que-e-como-obter/), [Guia Pilar de Aposentadoria Especial](/blog/aposentadoria-especial-guia-completo/), [Jurisprudência sobre LTCAT](/blog/aposentadoria-especial-guia-completo/).
 
 #LTCAT #LaudoTécnico #SegurançaDoTrabalho #AposentadoriaEspecial
 `,
@@ -7216,11 +7216,11 @@ A perícia médica muitas vezes decide o destino de um pedido de benefício. Che
 
 ## Conclusão
 
-Perícia bem-sucedida exige preparo e documentação robusta. **Precisa de um checklist completo para a perícia?** [Entre em contato com nossa equipe](/contato) para receber orientação personalizada.
+Perícia bem-sucedida exige preparo e documentação robusta. **Precisa de um checklist completo para a perícia?** [Entre em contato com nossa equipe](/contato/) para receber orientação personalizada.
 
 ---
 
-**Links relacionados:** [Benefícios por incapacidade no INSS: guia completo](/blog/beneficios-por-incapacidade-no-inss) | [Auxílio-doença: requisitos e passo a passo](/blog/auxilio-doenca-requisitos)
+**Links relacionados:** [Benefícios por incapacidade no INSS: guia completo](/blog/beneficios-por-incapacidade-no-inss/) | [Auxílio-doença: requisitos e passo a passo](/blog/auxilio-doenca-requisitos/)
 
 **Hashtags:** #PeríciaINSS #AuxílioDoença #DireitoPrevidenciário`,
   "bpc-vs-beneficios-inss": `## Introdução
@@ -7255,11 +7255,11 @@ O BPC é contínuo enquanto persistirem os requisitos; benefícios do INSS podem
 
 ## Conclusão
 
-A decisão sobre pleitear BPC ou benefício do INSS depende do perfil contributivo e socioeconômico. **Precisa de avaliação personalizada?** [Agende uma análise de elegibilidade](/contato) com nossa equipe.
+A decisão sobre pleitear BPC ou benefício do INSS depende do perfil contributivo e socioeconômico. **Precisa de avaliação personalizada?** [Agende uma análise de elegibilidade](/contato/) com nossa equipe.
 
 ---
 
-**Links relacionados:** [Benefícios por incapacidade no INSS: guia completo](/blog/beneficios-por-incapacidade-no-inss) | [BPC/LOAS: como solicitar](/blog/bpc-loas-como-solicitar)
+**Links relacionados:** [Benefícios por incapacidade no INSS: guia completo](/blog/beneficios-por-incapacidade-no-inss/) | [BPC/LOAS: como solicitar](/blog/bpc-loas-como-solicitar/)
 
 **Hashtags:** #BPC #LOAS #DireitosSociais`,
 
@@ -7303,11 +7303,11 @@ Intermediação de vagas, suporte na recolocação e acompanhamento do retorno �
 
 ## Conclusão
 
-A reabilitação pode ser a ponte para um novo trabalho e para a manutenção da dignidade do segurado. **Quer planejar um encaminhamento ou saber sobre vagas e cursos?** [Solicite nossa orientação](/contato).
+A reabilitação pode ser a ponte para um novo trabalho e para a manutenção da dignidade do segurado. **Quer planejar um encaminhamento ou saber sobre vagas e cursos?** [Solicite nossa orientação](/contato/).
 
 ---
 
-**Links relacionados:** [Benefícios por incapacidade no INSS: guia completo](/blog/beneficios-por-incapacidade-no-inss) | [Auxílio-doença: requisitos e como solicitar](/blog/auxilio-doenca-requisitos) | [Perícia médica do INSS: como se preparar](/blog/pericia-medica-inss-como-preparar)
+**Links relacionados:** [Benefícios por incapacidade no INSS: guia completo](/blog/beneficios-por-incapacidade-no-inss/) | [Auxílio-doença: requisitos e como solicitar](/blog/auxilio-doenca-requisitos/) | [Perícia médica do INSS: como se preparar](/blog/pericia-medica-inss-como-preparar/)
 
 **Hashtags:** #ReabilitaçãoProfissional #INSS #RetornoAoTrabalho`,
 
@@ -7384,7 +7384,7 @@ Tem dúvidas sobre tempo rural, atividade especial ou quer revisar sua aposentad
 
 ---
 
-**Links relacionados:** [Aposentadoria especial: guia completo](/blog/aposentadoria-especial-guia-completo) | [Aposentadoria rural: quem tem direito](/blog/aposentadoria-rural) | [Revisão de benefício por incapacidade](/blog/revisao-beneficio-incapacidade)
+**Links relacionados:** [Aposentadoria especial: guia completo](/blog/aposentadoria-especial-guia-completo/) | [Aposentadoria rural: quem tem direito](/blog/aposentadoria-rural/) | [Revisão de benefício por incapacidade](/blog/revisao-beneficio-incapacidade/)
 
 **Hashtags:** #TRF4 #AposentadoriaEspecial #TrabalhoRural #INSS #Previdência #PPP #AvisoPrévio`,
   "contribuindo-errado-para-o-inss": `## A surpresa desagradável na hora H

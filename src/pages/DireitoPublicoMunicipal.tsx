@@ -219,7 +219,7 @@ const DireitoPublicoMunicipal = () => {
               </span>
             </button>
             <Link
-              to="/contato"
+              to="/contato/"
               className="inline-flex items-center transition-colors hover:bg-[rgba(212,184,136,0.08)]"
               style={{
                 border: "1px solid rgba(212,184,136,0.45)",
@@ -351,7 +351,7 @@ const DireitoPublicoMunicipal = () => {
               </span>
             </button>
             <Link
-              to="/contato"
+              to="/contato/"
               className="inline-flex items-center transition-colors hover:bg-[rgba(212,184,136,0.08)]"
               style={{
                 border: "1px solid rgba(212,184,136,0.45)",

@@ -7,13 +7,13 @@ const Header = () => {
   const location = useLocation();
 
   const navigation = [
-    { name: "Áreas", href: "/areas-de-atuacao" },
-    { name: "Direito Público", href: "/direito-publico-municipal" },
-    { name: "Sócios", href: "/quem-somos" },
-    { name: "Casos", href: "/quem-somos#casos" },
+    { name: "Áreas", href: "/areas-de-atuacao/" },
+    { name: "Direito Público", href: "/direito-publico-municipal/" },
+    { name: "Sócios", href: "/quem-somos/" },
+    { name: "Casos", href: "/quem-somos/#casos" },
     { name: "Conteúdo", href: "/blog/" },
-    { name: "Descubra seu Direito", href: "/descubra-seus-direitos" },
-    { name: "FAQ", href: "/contato#faq" },
+    { name: "Descubra seu Direito", href: "/descubra-seus-direitos/" },
+    { name: "FAQ", href: "/contato/#faq" },
   ];
 
   const stripSlash = (p: string) => (p.length > 1 ? p.replace(/\/+$/, "") : p);
