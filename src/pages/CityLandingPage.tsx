@@ -283,9 +283,11 @@ const CityLandingPage = () => {
                   <div key={svc.title} className="bg-card rounded-xl p-6 border border-border card-shadow">
                     <h3 className="text-xl font-semibold text-foreground mb-2 font-display">{svc.title}</h3>
                     <p className="text-muted-foreground leading-relaxed mb-3">{svc.text}</p>
-                    <Link to={`${svc.href}/`} className="text-sm font-medium text-primary hover:underline">
-                      Saiba mais sobre este benefício →
-                    </Link>
+                    {svc.href && (
+                      <Link to={`${svc.href}/`} className="text-sm font-medium text-primary hover:underline">
+                        Saiba mais sobre este benefício →
+                      </Link>
+                    )}
                   </div>
                 ))}
               </div>
