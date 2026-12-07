@@ -1,5 +1,103 @@
 // Blog post contents - lazy loaded only when viewing individual posts
 const blogPostContents: Record<string, string> = {
+  "regras-de-aposentadoria-2027-o-que-muda": `## Faltam poucos meses, ou poucos dias?
+
+A Sandra tem 59 anos e é costureira desde os 25. Sempre ouviu que "a regra muda todo ano", mas nunca soube se a mudança de janeiro mexe com o caso dela. Faz a conta de cabeça, chega perto e deixa para ver "no ano que vem".
+
+Para quem está na situação da Sandra, olhar agora ou em janeiro pode significar meses a mais de trabalho. Duas regras de transição da reforma da Previdência ficam mais exigentes todo dia 1º de janeiro, e a próxima virada é em 01/01/2027.
+
+## Por que as regras mudam na virada do ano
+
+A reforma da Previdência, a Emenda Constitucional 103/2019, criou regras de transição para quem já contribuía para o INSS até 13/11/2019, data em que ela entrou em vigor. Duas dessas regras sobem um degrau a cada ano: a regra dos pontos e a regra da idade mínima progressiva.
+
+## Regra dos pontos: 93 vira 94, 103 vira 104
+
+Pela regra dos pontos (art. 15 da EC 103/2019), soma-se a idade com o tempo de contribuição. Além da pontuação, é preciso ter no mínimo 30 anos de contribuição, se mulher, e 35 anos, se homem.
+
+A pontuação começou em 86 para mulheres e 96 para homens, em 2019, e sobe 1 ponto a cada ano, desde 01/01/2020, até chegar a 100 e 105 (art. 15, § 1º). Fazendo a conta ano a ano:
+
+- **em 2026:** 93 pontos para a mulher e 103 para o homem;
+- **a partir de 01/01/2027:** 94 pontos para a mulher e 104 para o homem.
+
+Idade e tempo de contribuição são contados em dias, não só em anos cheios (art. 15, § 2º). Dá para estar a poucos meses dos pontos sem perceber.
+
+Exemplo: uma mulher com 59 anos de idade e 34 anos de contribuição soma 93 pontos. Se ela fechar essa conta até 31/12/2026, entra na regra de 2026. Se faltar um pouco e ela só completar em 2027, vai precisar de 94.
+
+## Idade mínima progressiva: 59,5 vira 60, 64,5 vira 65
+
+Pela regra da idade mínima progressiva (art. 16 da EC 103/2019), também são exigidos 30 anos de contribuição para a mulher e 35 para o homem, além de uma idade mínima que aumenta todo ano.
+
+Ela começou em 56 anos para a mulher e 61 para o homem e sobe 6 meses por ano, desde 01/01/2020, até chegar a 62 e 65 (art. 16, § 1º). Na prática:
+
+- **em 2026:** 59 anos e 6 meses para a mulher e 64 anos e 6 meses para o homem;
+- **a partir de 01/01/2027:** 60 anos para a mulher e 65 anos para o homem.
+
+Para os homens, 2027 é o fim da escada: a idade chega a 65 e para. Para as mulheres, continua subindo até 62.
+
+Para o professor da educação básica com tempo exclusivo de magistério, as idades e o tempo são 5 anos menores, com o mesmo aumento anual (art. 16, § 2º). Quem é professor pode ver o artigo "Aposentadoria do professor: regra antiga, regra nova e o que conta como magistério".
+
+## E as outras regras de transição?
+
+Nem toda regra muda em janeiro. Pela própria EC 103/2019:
+
+- a regra do pedágio de 50% (art. 17) e a do pedágio de 100% (art. 20, com idade mínima de 57 anos para a mulher e 60 para o homem) não têm aumento anual;
+- a aposentadoria por idade da transição (art. 18) já chegou ao limite de 62 anos para a mulher em 2023;
+- a transição da aposentadoria especial (art. 21) usa pontos fixos, que não sobem com o calendário.
+
+Para entender todas as opções, veja "As 4 regras de transição da reforma previdenciária: qual é a sua?".
+
+## Completei em 2026, mas só vou pedir depois. Perco?
+
+Não precisa correr para o INSS no dia 31 de dezembro. O que importa é a data em que você reuniu todos os requisitos, e não a data do pedido.
+
+A Constituição protege o direito adquirido (art. 5º, XXXVI), e a própria EC 103/2019 diz que a aposentadoria fica assegurada quando os requisitos forem preenchidos (arts. 15 e 16). O STF também decidiu, no RE 630.501 (Tema 334 da repercussão geral), que o cálculo deve observar o quadro mais favorável ao segurado a partir do momento em que ele cumpriu os requisitos, mesmo que a aposentadoria seja pedida depois.
+
+Um cuidado prático: em regra, o pagamento começa na data do pedido, salvo quando o empregado pede em até 90 dias depois de sair do emprego (arts. 49 e 54 da Lei 8.213/91). Quem demora a pedir pode deixar de receber os meses de espera. Também vale lembrar que o valor pode mudar conforme a regra usada (art. 26 da EC 103/2019), então pedir já ou esperar é decisão para tomar com a conta na mão.
+
+## Por que conferir o CNIS agora
+
+O CNIS é o extrato de vínculos e contribuições que o INSS usa para contar o seu tempo, disponível no Meu INSS. Erros nele são comuns e podem esconder justamente os meses que fechariam os requisitos ainda em 2026.
+
+Vale olhar com atenção:
+
+- empregos sem data de saída ou com salário zerado;
+- períodos que não aparecem, como trabalho antigo, tempo de serviço militar ou trabalho rural;
+- contribuições como autônomo ou MEI pagas abaixo do mínimo, que podem não contar;
+- tempo em atividade insalubre até 13/11/2019, que ainda pode ser convertido em tempo comum (art. 25, § 2º, da EC 103/2019).
+
+Se faltar algum período, junte documentos como carteira de trabalho, contracheques, rescisão ou extrato do FGTS. O artigo "Conferir o CNIS Antes de Pedir Aposentadoria: Por Que é Essencial" explica esse passo a passo.
+
+## Perguntas rápidas
+
+**Se eu completar os 93 pontos em 31/12/2026, vale a regra de 2026?**
+Sim, desde que, nessa data, você também tenha o tempo mínimo de contribuição (30 anos, se mulher). A exigência é a do ano em que os requisitos foram cumpridos (art. 15 da EC 103/2019).
+
+**Preciso dar entrada no INSS ainda este ano?**
+Não para garantir a regra. Mas o pagamento costuma contar da data do pedido, então a demora pode custar meses de benefício.
+
+**Comecei a contribuir depois de 13/11/2019. Essas regras valem para mim?**
+Não. As regras de transição são para quem já era filiado ao INSS antes da reforma (arts. 15 e 16 da EC 103/2019).
+
+## Ficou com dúvida?
+
+Está perto de completar os requisitos e quer saber se fecha a conta ainda em 2026? Fale com a equipe da Spier & Anorte pelo WhatsApp e tire a sua dúvida.
+
+Chamar no WhatsApp
+
+Cada caso precisa ser analisado individualmente.
+
+*Spier & Anorte Advogados Associados, OAB/RS 4.809. Dr. Cássio Fraga Anorte, OAB/RS 73.679. Conteúdo informativo.*
+
+<!-- CONFERIDO PELO LÚCIO 30/11/2026: fontes + links
+- EC 103/2019, arts. 15 (pontos 86/96, +1 por ano desde 01/01/2020 até 100/105; contagem em dias, § 2º), 16 (idade 56/61, +6 meses por ano até 62/65; professor -5 anos até 57/60, § 2º), 17, 18 (§ 1º, mulher até 62), 20, 21 (pontos fixos 66/76/86), 25, § 2º, 26 e 36, III. Lido no Planalto em 30/11/2026: https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc103.htm
+  Conta: 2026 = 93/103 pontos e 59a6m/64a6m; 2027 = 94/104 pontos e 60/65 anos. CONFIRMADO.
+- CF, art. 5º, XXXVI: https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm
+- STF, RE 630.501, Tema 334 da RG, Plenário, Rel. Min. Ellen Gracie, julgado em 21/02/2013, acórdão no DJe de 26/08/2013. Tese: "Para o cálculo da renda mensal inicial, cumpre observar o quadro mais favorável ao beneficiário, pouco importando o decesso remuneratório ocorrido em data posterior ao implemento das condições legais para a aposentadoria, respeitadas a decadência do direito à revisão e a prescrição quanto às prestações vencidas." CONFIRMADO.
+  Link correto (o do rascunho, incidente 3897876, dava erro 400): https://portal.stf.jus.br/jurisprudenciaRepercussao/verAndamentoProcesso.asp?incidente=3954926&numeroProcesso=630501&classeProcesso=RE&numeroTema=334
+  Tese: https://portal.stf.jus.br/jurisprudenciaRepercussao/verTeseTema.asp?numTema=334
+- Lei 8.213/91, arts. 49 e 54 (DIB na data do requerimento, salvo empregado que pede em até 90 dias do desligamento): https://www.planalto.gov.br/ccivil_03/leis/l8213compilado.htm
+- RETIRADO: art. 122 da Lei 8.213/91. Existe (redação da Lei 9.528/97), mas trata só do segurado que completou 35/30 anos de SERVIÇO e optou por continuar em atividade; não sustenta a afirmação geral sobre as regras de transição (FORÇADO). Substituído por EC 103, arts. 15 e 16, e Tema 334.
+-->`,
   "pente-fino-inss-convocado-pericia-o-que-fazer": `## O aviso que ninguém gosta de receber
 
 A Rosângela é costureira e recebe auxílio-doença por causa de uma hérnia de disco que ainda não deixa ela ficar sentada por muito tempo. Numa manhã, chegou o aviso: ela foi convocada para uma nova perícia no INSS.

@@ -22,6 +22,16 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    id: "regras-de-aposentadoria-2027-o-que-muda",
+    image: "/blog/regras-de-aposentadoria-2027-o-que-muda.jpg",
+    title: "Regras de aposentadoria 2027: o que muda em 1º de janeiro",
+    excerpt: "As regras de aposentadoria 2027 pedem mais pontos e mais idade. Quem completar os requisitos até 31/12/2026 se aposenta pela regra atual. Veja como conferir.",
+    date: "7 de dezembro de 2026",
+    category: "Aposentadoria",
+    author: "Equipe Spier & Anorte",
+    cluster: "aposentadorias"
+  },
+  {
     id: "pente-fino-inss-convocado-pericia-o-que-fazer",
     image: "/blog/pente-fino-inss-convocado-pericia-o-que-fazer.jpg",
     title: "Pente-fino do INSS: fui convocado para perícia, e agora?",
