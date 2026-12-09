@@ -1,5 +1,100 @@
 // Blog post contents - lazy loaded only when viewing individual posts
 const blogPostContents: Record<string, string> = {
+  "auxilio-acidente-e-aposentadoria-da-para-receber-os-dois": `## A dúvida que aparece perto da aposentadoria
+
+O Jair é motorista e perdeu parte do movimento do joelho num acidente de moto, há dez anos. Desde então, recebe o auxílio-acidente junto com o salário. Agora, com 64 anos, está perto de se aposentar e ouviu de um colega que "o INSS corta o auxílio quando a aposentadoria sai".
+
+Ele ficou preocupado. Afinal, são anos recebendo aquele valor todo mês. Vale a pena se aposentar? Vai perder dinheiro? A resposta tem uma parte que preocupa e outra que muita gente não conhece.
+
+## A regra geral: não dá para acumular
+
+Para a grande maioria das pessoas, o auxílio-acidente e a aposentadoria não podem ser recebidos ao mesmo tempo. A Lei 8.213/91 diz que o auxílio-acidente é devido até a véspera do início de qualquer aposentadoria (art. 86, § 1º) e proíbe a sua acumulação com qualquer aposentadoria (art. 86, § 2º).
+
+Na prática, quando a aposentadoria começa, o auxílio-acidente termina no dia anterior. Isso vale para todos os tipos: por idade, por tempo de contribuição, especial e também a aposentadoria por incapacidade permanente, a antiga aposentadoria por invalidez.
+
+Essa proibição entrou na lei em novembro de 1997. Antes disso, a acumulação era permitida.
+
+## Quem ainda pode receber os dois
+
+A Súmula 507 do Superior Tribunal de Justiça resolveu quem fica na regra antiga. Ela diz que a acumulação de auxílio-acidente com aposentadoria só é possível quando a lesão incapacitante e a aposentadoria são anteriores a 11/11/1997. O STJ firmou a mesma tese no julgamento de recursos repetitivos (Tema 555, REsp 1.296.673/MG).
+
+Ou seja, para acumular, as duas coisas precisam ter acontecido antes dessa data:
+
+- o acidente ou a doença que deixou a sequela;
+- o início da aposentadoria.
+
+Quando a sequela vem de doença profissional ou do trabalho, a data da lesão segue o critério do art. 23 da Lei 8.213/91, citado na própria súmula.
+
+Quem se aposentou depois de 11/11/1997, ou teve a lesão depois dessa data, está na regra atual e não acumula.
+
+## A parte boa: o auxílio-acidente aumenta a sua média
+
+Aqui está o que pouca gente sabe. O auxílio-acidente acaba, mas ele não desaparece da sua história no INSS.
+
+A Lei 8.213/91 determina que o valor mensal do auxílio-acidente integra o salário de contribuição para o cálculo de qualquer aposentadoria (art. 31). Em palavras simples: em cada mês em que você recebeu o auxílio-acidente, o valor dele é somado ao seu salário para formar a média que define a aposentadoria. O valor final da média continua limitado ao teto do INSS (art. 29, § 2º, da Lei 8.213/91).
+
+Exemplo: o Jair ganhava R$ 2.500 de salário e recebia R$ 900 de auxílio-acidente. Para o cálculo da aposentadoria, cada um desses meses conta como R$ 3.400. Ao longo de dez anos, isso pode puxar a média para cima.
+
+Por isso, vale conferir no CNIS e na carta de concessão da aposentadoria se o INSS considerou o auxílio-acidente no cálculo. Quando isso não acontece, pode ser caso de pedir revisão.
+
+## O que dá para acumular com o auxílio-acidente
+
+Enquanto a aposentadoria não chega, o auxílio-acidente pode ser recebido junto com:
+
+- **o salário:** o recebimento de salário não prejudica o auxílio-acidente (art. 86, § 2º e § 3º, da Lei 8.213/91);
+- **outros benefícios, exceto aposentadoria:** a regra está no art. 86, § 3º;
+- **pensão por morte e seguro-desemprego:** a lei permite expressamente essas acumulações (art. 124, parágrafo único, da Lei 8.213/91).
+
+O que não pode é receber mais de um auxílio-acidente ao mesmo tempo (art. 124, V, da Lei 8.213/91).
+
+Se você quer entender melhor o valor do benefício e os atrasados, veja "Auxílio-acidente: o valor e os atrasados de até 5 anos".
+
+## Já sou aposentado e me acidentei. Tenho direito?
+
+Em regra, não. O aposentado que continua trabalhando, ou que volta ao trabalho, não tem direito a benefícios do INSS por causa dessa nova atividade, com exceção do salário-família e da reabilitação profissional, quando empregado (art. 18, § 2º, da Lei 8.213/91). Isso inclui o auxílio-acidente.
+
+## Antes de pedir a aposentadoria, faça as contas
+
+Como o auxílio-acidente acaba quando a aposentadoria começa, a decisão sobre quando se aposentar merece atenção. Alguns pontos para olhar com calma:
+
+1. **Quanto você vai receber de aposentadoria.** Ela substitui o auxílio-acidente, e o salário continua se você seguir trabalhando.
+2. **Se o auxílio-acidente entrou na média.** Isso pode mudar o valor da aposentadoria (art. 31 da Lei 8.213/91).
+3. **Qual regra de aposentadoria é mais vantajosa** para o seu caso.
+4. **Se ainda não pediu o auxílio-acidente** e tem sequela de acidente, o ideal é fazer o pedido antes de se aposentar, porque, depois que a aposentadoria começa, o auxílio-acidente deixa de ser devido (art. 86, § 1º, da Lei 8.213/91). O artigo "Como pedir auxílio-acidente no INSS: passo a passo" mostra o caminho.
+
+Cada uma dessas respostas depende do seu histórico de contribuições. Não existe regra única que sirva para todo mundo.
+
+## Perguntas rápidas
+
+**O INSS corta o auxílio-acidente automaticamente quando eu me aposento?**
+O benefício é devido só até a véspera do início da aposentadoria (art. 86, § 1º, da Lei 8.213/91).
+
+**Me aposentei em 1995 e o acidente foi em 1990. Posso receber os dois?**
+Pela Súmula 507 do STJ, quando a lesão e a aposentadoria são anteriores a 11/11/1997, a acumulação é possível.
+
+**Vale a pena adiar a aposentadoria para continuar com o auxílio-acidente?**
+Depende do valor de cada benefício, da regra de aposentadoria e da sua saúde. É uma conta para fazer caso a caso.
+
+**O auxílio-acidente conta no cálculo da aposentadoria?**
+Sim. O valor mensal dele integra o salário de contribuição para o cálculo (art. 31 da Lei 8.213/91).
+
+## Ficou com dúvida?
+
+Recebe auxílio-acidente e está perto de se aposentar? Fale com a equipe da Spier & Anorte pelo WhatsApp e tire a sua dúvida.
+
+Chamar no WhatsApp
+
+Cada caso precisa ser analisado individualmente.
+
+*Spier & Anorte Advogados Associados, OAB/RS 4.809. Dr. Cássio Fraga Anorte, OAB/RS 73.679. Conteúdo informativo.*
+
+<!-- CONFERIDO PELO LÚCIO 30/11/2026: fontes + links
+- Lei 8.213/91, arts. 18, § 2º; 23; 29, § 2º; 31; 86, §§ 1º, 2º e 3º (redação da Lei 9.528/97); 124, V e parágrafo único. Lido no Planalto em 30/11/2026: https://www.planalto.gov.br/ccivil_03/leis/l8213compilado.htm  CONFIRMADO.
+- Lei 9.528, de 10/12/1997 (conversão da MP 1.596-14/1997, DOU de 11/11/1997): https://www.planalto.gov.br/ccivil_03/leis/l9528.htm
+- STJ, Tema repetitivo 555, Primeira Seção, REsp 1.296.673/MG, Rel. Min. Herman Benjamin, julgado em 22/08/2012, acórdão publicado em 03/09/2012, trânsito em 04/10/2012. Tese: "A acumulação do auxílio-acidente com proventos de aposentadoria pressupõe que a eclosão da lesão incapacitante, apta a gerar o direito ao auxílio-acidente, e a concessão da aposentadoria sejam anteriores à alteração do art. 86, §§ 2º e 3º, da Lei 8.213/1991, promovida em 11.11.1997 pela Medida Provisória 1.596-14/1997, posteriormente convertida na Lei 9.528/1997." Lido no portal do STJ (via proxy BR), que indica "Súmula originada do tema: Súmula 507/STJ". CONFIRMADO; número do REsp correto.
+  https://processo.stj.jus.br/repetitivos/temas_repetitivos/pesquisa.jsp?novaConsulta=true&tipo_pesquisa=T&cod_tema_inicial=555&cod_tema_final=555
+- STJ, Súmula 507 (Primeira Seção), VIGENTE: "A acumulação de auxílio-acidente com aposentadoria pressupõe que a lesão incapacitante e a aposentadoria sejam anteriores a 11/11/1997, observado o critério do art. 23 da Lei n. 8.213/1991 para definição do momento da lesão nos casos de doença profissional ou do trabalho." O SCON recusou o acesso (403, também pelo proxy); texto conferido na base aberta, commit 325519b156d8, cópia de 14/11/2026. 11/11/1997 é a data de corte do enunciado, não a data de aprovação da súmula (que o post não cita). Link oficial para abrir no navegador: https://scon.stj.jus.br/SCON/sumstj/toc.jsp?livre=%27507%27.num.&O=JT
+-->`,
   "regras-de-aposentadoria-2027-o-que-muda": `## Faltam poucos meses, ou poucos dias?
 
 A Sandra tem 59 anos e é costureira desde os 25. Sempre ouviu que "a regra muda todo ano", mas nunca soube se a mudança de janeiro mexe com o caso dela. Faz a conta de cabeça, chega perto e deixa para ver "no ano que vem".

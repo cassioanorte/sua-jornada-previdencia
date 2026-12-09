@@ -22,6 +22,16 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    id: "auxilio-acidente-e-aposentadoria-da-para-receber-os-dois",
+    image: "/blog/auxilio-acidente-e-aposentadoria-da-para-receber-os-dois.jpg",
+    title: "Auxílio-acidente e aposentadoria: dá para receber os dois?",
+    excerpt: "Recebe auxílio-acidente e vai se aposentar? Entenda quando o benefício acaba, quem ainda pode acumular os dois e como ele entra no cálculo da sua aposentadoria.",
+    date: "9 de dezembro de 2026",
+    category: "Auxílio-Acidente",
+    author: "Equipe Spier & Anorte",
+    cluster: "acidente"
+  },
+  {
     id: "regras-de-aposentadoria-2027-o-que-muda",
     image: "/blog/regras-de-aposentadoria-2027-o-que-muda.jpg",
     title: "Regras de aposentadoria 2027: o que muda em 1º de janeiro",
