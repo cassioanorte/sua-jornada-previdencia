@@ -22,6 +22,16 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    id: "comecei-a-pagar-o-inss-ja-doente-auxilio-doenca",
+    image: "/blog/comecei-a-pagar-o-inss-ja-doente-auxilio-doenca.jpg",
+    title: "Comecei a pagar o INSS já doente: posso receber auxílio-doença?",
+    excerpt: "Quem começa a contribuir já com a doença costuma ouvir um não do INSS. Entenda a diferença entre ter a doença e estar incapaz, e quando o agravamento muda a análise.",
+    date: "11 de dezembro de 2026",
+    category: "Auxílio-Doença",
+    author: "Equipe Spier & Anorte",
+    cluster: "incapacidade"
+  },
+  {
     id: "auxilio-acidente-e-aposentadoria-da-para-receber-os-dois",
     image: "/blog/auxilio-acidente-e-aposentadoria-da-para-receber-os-dois.jpg",
     title: "Auxílio-acidente e aposentadoria: dá para receber os dois?",

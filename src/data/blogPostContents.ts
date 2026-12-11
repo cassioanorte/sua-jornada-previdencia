@@ -1,5 +1,93 @@
 // Blog post contents - lazy loaded only when viewing individual posts
 const blogPostContents: Record<string, string> = {
+  "comecei-a-pagar-o-inss-ja-doente-auxilio-doenca": `## "Você já estava doente quando começou a pagar"
+
+A Marta trabalhou a vida inteira como diarista, sem carteira assinada e sem contribuir. Aos 50 anos, já com dor na coluna, começou a pagar o carnê do INSS. Dois anos depois, a hérnia piorou, ela não conseguiu mais trabalhar e pediu o auxílio-doença.
+
+A resposta veio negativa, com uma frase que muita gente conhece: a doença já existia antes de ela entrar no INSS.
+
+A Marta ficou com a impressão de que pagou à toa. Mas a lei não fala só em doença. Ela fala em incapacidade, e essa diferença muda a análise.
+
+## O que a lei diz sobre doença preexistente
+
+A Lei 8.213/91 diz que o auxílio-doença não é devido a quem se filia ao INSS já portador da doença ou da lesão que serve de base para o pedido. Na mesma frase, abre uma exceção: o benefício é devido quando a incapacidade surge por causa da progressão ou do agravamento dessa doença ou lesão (art. 59, § 1º).
+
+A mesma regra vale para a aposentadoria por incapacidade permanente, a antiga aposentadoria por invalidez (art. 42, § 2º).
+
+A ideia por trás da regra é simples: o INSS funciona como um seguro. Quem entra no sistema já sem condições de trabalhar não está protegido por aquela contribuição. Mas quem entra com uma doença e ainda consegue trabalhar está em outra situação.
+
+## Ter a doença não é o mesmo que estar incapaz
+
+Esse é o ponto central. Muita gente convive anos com uma doença e trabalha normalmente: pressão alta, diabetes, problema de coluna, artrose. A doença existe, mas não impede o trabalho.
+
+Para o INSS, o que pesa é a data de início da incapacidade, ou seja, quando o problema passou a impedir o trabalho. Essa data pode ser bem posterior ao dia em que a doença apareceu.
+
+No caso da Marta, a pergunta certa não é "ela tinha hérnia quando começou a pagar?", e sim "ela já estava incapaz de trabalhar como diarista naquela época?". Se ela trabalhava normalmente e a incapacidade veio depois, com a piora da doença, a situação pode se encaixar na exceção da lei.
+
+## Como a piora aparece no papel
+
+Agravamento não se presume, ele precisa aparecer nos documentos. Alguns que costumam ajudar a mostrar a linha do tempo:
+
+- exames antigos e recentes do mesmo problema, que permitem comparar a evolução;
+- laudos e receitas que mostram mudança de tratamento, como remédio mais forte, fisioterapia ou indicação de cirurgia;
+- registros de internação ou de procedimentos;
+- provas de que a pessoa trabalhava normalmente depois de começar a contribuir, como recibos, declarações de clientes ou o próprio histórico de contribuições como autônoma.
+
+Se o laudo diz só "paciente portador de hérnia de disco", sem datas e sem descrever a piora, a perícia pode ligar a incapacidade ao momento em que a doença apareceu. Por isso vale pedir ao médico que registre, com clareza, quando os sintomas pioraram e o que mudou na capacidade de trabalhar.
+
+## Carência e pagamento em atraso: dois cuidados
+
+Além da questão da doença, o auxílio-doença em regra exige 12 contribuições mensais (art. 25, I, da Lei 8.213/91), salvo as exceções da lei, como acidente de qualquer natureza e algumas doenças graves que aparecem depois da entrada no INSS (art. 26, II).
+
+Um erro comum de quem contribui por conta própria: pagar de uma vez vários meses atrasados quando a doença aperta. Para o contribuinte individual, as contribuições pagas com atraso, referentes a meses anteriores ao primeiro pagamento em dia, não contam para a carência (art. 27, II, da Lei 8.213/91). Pagar atrasado nessa hora pode não resolver.
+
+Se a dúvida for se você ainda estava segurado quando ficou doente, veja "[Parei de contribuir porque fiquei doente: perdi a qualidade de segurado?](https://spiereanorte.adv.br/blog/sumula-26-agu-parou-de-contribuir-doenca-qualidade-de-segurado/)".
+
+## Recebi o não. E agora?
+
+Se o INSS negou dizendo que a doença é anterior à filiação, vale olhar com calma:
+
+1. **O motivo exato da negativa**, na carta de indeferimento ou no Meu INSS.
+2. **A data de início da incapacidade que a perícia fixou.** O laudo da perícia pode ser baixado no próprio Meu INSS.
+3. **Os seus documentos médicos**, para ver se eles mostram a piora depois que você começou a contribuir.
+4. **O histórico de contribuições no CNIS**, para conferir carência e qualidade de segurado.
+
+Para entender os caminhos depois de uma negativa, veja "[INSS negou seu auxílio-doença? Veja o que fazer agora](https://spiereanorte.adv.br/blog/inss-negou-auxilio-doenca-o-que-fazer/)".
+
+## Perguntas rápidas
+
+**Tenho uma doença antiga. Não adianta contribuir?**
+Não é bem assim. A lei impede o benefício quando a incapacidade já existia ao entrar no INSS, mas admite o benefício quando a incapacidade vem da progressão ou do agravamento da doença (art. 59, § 1º, da Lei 8.213/91).
+
+**Quem decide quando a incapacidade começou?**
+No pedido administrativo, a perícia médica do INSS. Se houver discussão na Justiça, um perito nomeado pelo juiz analisa de novo, com os documentos do processo.
+
+**Se eu pagar os meses atrasados agora, resolve?**
+Para o contribuinte individual, contribuições pagas com atraso, de meses anteriores ao primeiro pagamento em dia, não contam para a carência (art. 27, II, da Lei 8.213/91).
+
+**Isso vale também para a aposentadoria por invalidez?**
+Sim. A regra da doença preexistente, com a mesma exceção do agravamento, está no art. 42, § 2º, da Lei 8.213/91.
+
+## Ficou com dúvida?
+
+O INSS negou o seu auxílio-doença dizendo que a doença é anterior? Fale com a equipe da Spier & Anorte pelo WhatsApp e tire a sua dúvida.
+
+Chamar no WhatsApp
+
+Telefones: (54) 3286-7220 e (54) 99987-0786
+
+Cada caso precisa ser analisado individualmente.
+
+*Spier & Anorte Advogados Associados, OAB/RS 4.809. Dr. Cássio Fraga Anorte, OAB/RS 73.679. Conteúdo informativo.*
+
+<!-- CONFERIDO PELO LÚCIO 04/12/2026 (propostas/conferencia-lucio-20261204.md), correções aplicadas pelo Jonathan:
+- Lei 8.213/91, art. 59, § 1º (redação da Lei 13.846/2019), art. 42, § 2º, art. 25, I, art. 26, II, art. 27, II, arts. 43 e 60 (data do início da incapacidade). Planalto, lido em 04/12/2026: https://www.planalto.gov.br/ccivil_03/leis/l8213compilado.htm  CONFIRMADO.
+- Art. 26, II: dispensa de carência nas doenças da lista só para quem é acometido depois de filiar-se. Texto ajustado.
+- Data de início da incapacidade: Lei 8.213, arts. 43 e 60; CRPS, Enunciado 7, I: https://www.gov.br/previdencia/pt-br/acesso-a-informacao/participacao-social/conselhos-e-orgaos-colegiados/conselho-de-recursos-da-previdencia-social/enunciados-e-editais/copy_of_enunciadosn1aon19dou_23072026atualizado.pdf  CONFIRMADO. "Data de início da doença" retirada (sem norma lida).
+- Laudo da perícia baixado no Meu INSS: https://www.gov.br/pt-br/servicos/solicitar-laudo-medico  CONFIRMADO.
+- CPC, art. 465 (perito nomeado pelo juiz): https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm  CONFIRMADO.
+- Súmula 53 da TNU RETIRADA do post (portal do CJF bloqueado, texto não lido; o caso se sustenta no art. 59, § 1º).
+-->`,
   "auxilio-acidente-e-aposentadoria-da-para-receber-os-dois": `## A dúvida que aparece perto da aposentadoria
 
 O Jair é motorista e perdeu parte do movimento do joelho num acidente de moto, há dez anos. Desde então, recebe o auxílio-acidente junto com o salário. Agora, com 64 anos, está perto de se aposentar e ouviu de um colega que "o INSS corta o auxílio quando a aposentadoria sai".
